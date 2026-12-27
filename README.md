@@ -1,0 +1,55 @@
+<p><img src="assets/banner.png" alt="Portrait of Salma Putri Insani, Data Science student and aspiring AI research engineer" width="100%"></p>
+
+I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I'm interested in neuroscience and quantitative research, and I also build 3D websites.
+
+[Try Euterpe](https://euterpe-app.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani)
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://euterpe-app.vercel.app/"><img src="assets/euterpe.png" alt="Three screens of the Euterpe app: lessons, tuner and violin chords" width="100%"></a>
+<h3><a href="https://euterpe-app.vercel.app/">Euterpe</a></h3>
+Learn violin and guitar with 3D instruments, a tuner, a metronome and step-by-step lessons. I built it with AI tools.
+<br><br>
+<code>JavaScript</code> <code>Three.js</code> <code>Supabase</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/salmaputriinsani-alt/mit-medicine-hackathon"><img src="assets/aurelix.png" alt="The Aurelix AI screen where a doctor reviews retina photos" width="100%"></a>
+<h3><a href="https://github.com/salmaputriinsani-alt/mit-medicine-hackathon">Aurelix AI</a></h3>
+Finding eye damage from diabetes earlier. My team took <b>3rd place at MIT Hacking Medicine Malaysia 2026</b>, where I led AI research and data science. The demo uses synthetic data.
+<br><br>
+<code>React</code> <code>TypeScript</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/glucopass.png" alt="A plate of nasi lemak, one of the meals GlucoPass can analyse" width="100%">
+<h3>GlucoPass</h3>
+An Android prototype that estimates what is in a Malaysian meal and shows a simulated blood sugar forecast.
+<br><br>
+<code>Kotlin</code> <code>Jetpack Compose</code> <code>Firebase</code> <code>Gemini</code>
+</td>
+<td width="50%" valign="top">
+<img src="assets/smart-bin.png" alt="A model of the Smart Bin with a camera and two compartments" width="100%">
+<h3>Smart Bin AI</h3>
+A bin that recognises rubbish with a camera and sorts it by type. Still in progress.
+<br><br>
+<code>Python</code> <code>YOLO</code> <code>Raspberry Pi</code> <code>ESP32</code>
+</td>
+</tr>
+</table>
+
+## Working on now
+
+**Stride**, my final year project: one place to find research, events, hackathons, scholarships and internships. It grew out of CareerVerse AI, which reached the Top 80 of 1,000+ in the international Talentbank Tech Hackathon.
+
+## Skills
+
+| Area | Tools |
+| --- | --- |
+| **AI and data** | Python, SQL, pandas, scikit-learn, XGBoost |
+| **Neuroscience** | R, Keras |
+| **Finance** | OCaml (learning) |
+| **Web and mobile** | JavaScript, TypeScript, React, Three.js, Kotlin |

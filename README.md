@@ -1,8 +1,10 @@
-<p><img src="assets/banner.png" alt="Portrait of Salma Putri Insani, Data Science student and aspiring AI research engineer" width="100%"></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.jpg"><img src="assets/hero.webp" alt="Salma Putri Insani, AI research and 3D websites. Salma smiles with crossed arms while a 3D robot, camera, flower and paper plane turn and are outlined one by one, as in computer vision" width="100%"></picture></p>
 
 I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I'm interested in neuroscience and quantitative research, and I also build 3D websites.
 
 [Try Euterpe](https://euterpe-app.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani)
+
+<img src="https://raw.githubusercontent.com/salmaputriinsani-alt/salmaputriinsani-alt/output/contributions.svg" alt="My GitHub contributions in the last year as a 3D graph in maroon and ivory" width="100%">
 
 ## Projects
 

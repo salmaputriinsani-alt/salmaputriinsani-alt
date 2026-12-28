@@ -1,8 +1,8 @@
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.jpg"><img src="assets/hero.webp" alt="Salma Putri Insani, AI research and 3D websites. Salma smiles with crossed arms while a 3D robot, camera, flower and paper plane turn and are outlined one by one, as in computer vision" width="100%"></picture></p>
+<p><a href="https://salma-portofolio-online.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.jpg"><img src="assets/hero.webp" alt="Salma Putri Insani, AI research and 3D websites. Salma smiles with crossed arms while a 3D robot, camera, flower and paper plane turn and are outlined one by one, as in computer vision" width="100%"></picture></a></p>
 
 I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I'm interested in neuroscience and quantitative research, and I also build 3D websites.
 
-[Try Euterpe](https://euterpe-app.vercel.app/) · [Try Aurelix AI](https://mit-medicine-hackathon-l5ne.vercel.app) · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani)
+**[My portfolio](https://salma-portofolio-online.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani) · [Euterpe](https://euterpe-app.vercel.app/) · [Aurelix AI](https://mit-medicine-hackathon-l5ne.vercel.app)
 
 <img src="https://raw.githubusercontent.com/salmaputriinsani-alt/salmaputriinsani-alt/output/contributions.svg" alt="My GitHub contributions in the last year as a 3D graph in maroon and ivory" width="100%">
 

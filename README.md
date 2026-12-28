@@ -2,7 +2,7 @@
 
 I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I'm interested in neuroscience and quantitative research, and I also build 3D websites.
 
-**[My portfolio](https://salma-portofolio-online.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani) · [Euterpe](https://euterpe-app.vercel.app/) · [Aurelix AI](https://mit-medicine-hackathon-l5ne.vercel.app)
+**[My portfolio](https://salma-portofolio-online.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani) · [Euterpe](https://euterpe-app.vercel.app/) · [Aurelix AI](https://mit-medicine-hackathon-l5ne.vercel.app) · [GlucoPass](https://glucopass-web-v.vercel.app/)
 
 <img src="https://raw.githubusercontent.com/salmaputriinsani-alt/salmaputriinsani-alt/output/contributions.svg" alt="My GitHub contributions in the last year as a 3D graph in maroon and ivory" width="100%">
 
@@ -31,9 +31,11 @@ Finding eye damage from diabetes earlier. My team took <b>3rd place at MIT Hacki
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/glucopass.png" alt="Two GlucoPass screens, the blood sugar forecast and the meal page, beside a photo of nasi lemak" width="100%">
-<h3>GlucoPass</h3>
-An Android prototype that estimates what is in a Malaysian meal and shows a simulated blood sugar forecast.
+<a href="https://glucopass-web-v.vercel.app/"><img src="assets/glucopass.png" alt="Two GlucoPass screens, the blood sugar forecast and the meal page, beside a photo of nasi lemak" width="100%"></a>
+<h3><a href="https://glucopass-web-v.vercel.app/">GlucoPass</a></h3>
+An Android prototype that estimates what is in a Malaysian meal and shows a simulated blood sugar forecast. The web demo uses sample data.
+<br><br>
+<a href="https://glucopass-web-v.vercel.app/"><b>Live demo</b></a>
 <br><br>
 <code>Kotlin</code> <code>Jetpack Compose</code> <code>Firebase</code> <code>Gemini</code>
 </td>

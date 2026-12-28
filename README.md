@@ -2,7 +2,7 @@
 
 I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I'm interested in neuroscience and quantitative research, and I also build 3D websites.
 
-**[myportofolio 👩🏻‍💻⛄](https://salma-portofolio-online.vercel.app)** · **[linkedin ❄️](https://www.linkedin.com/in/salmaputriinsani)**
+**[myportofolio 👩🏻‍💻⛄](https://salma-portofolio-online.vercel.app)** · **[linkedin ❄️](https://www.linkedin.com/in/salmaputriinsani)** · **[instagram 🌷](https://www.instagram.com/slmaptrins)** · **[kaggle 📊](https://www.kaggle.com/slmaptrins)**
 
 <img src="https://raw.githubusercontent.com/salmaputriinsani-alt/salmaputriinsani-alt/output/contributions.svg" alt="My GitHub contributions in the last year as a 3D graph in maroon and ivory" width="100%">
 

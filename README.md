@@ -2,7 +2,7 @@
 
 I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I'm interested in neuroscience and quantitative research, and I also build 3D websites.
 
-[Try Euterpe](https://euterpe-app.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani)
+[Try Euterpe](https://euterpe-app.vercel.app/) · [Try Aurelix AI](https://mit-medicine-hackathon-l5ne.vercel.app) · [LinkedIn](https://www.linkedin.com/in/salmaputriinsani)
 
 <img src="https://raw.githubusercontent.com/salmaputriinsani-alt/salmaputriinsani-alt/output/contributions.svg" alt="My GitHub contributions in the last year as a 3D graph in maroon and ivory" width="100%">
 
@@ -15,19 +15,23 @@ I study Computer Science (Data Science) at Albukhary International University in
 <h3><a href="https://euterpe-app.vercel.app/">Euterpe</a></h3>
 Learn violin and guitar with 3D instruments, a tuner, a metronome and step-by-step lessons. I built it with AI tools.
 <br><br>
+<a href="https://euterpe-app.vercel.app/"><b>Open the app</b></a>
+<br><br>
 <code>JavaScript</code> <code>Three.js</code> <code>Supabase</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/salmaputriinsani-alt/mit-medicine-hackathon"><img src="assets/aurelix.png" alt="The Aurelix AI screen where a doctor reviews retina photos" width="100%"></a>
-<h3><a href="https://github.com/salmaputriinsani-alt/mit-medicine-hackathon">Aurelix AI</a></h3>
+<a href="https://mit-medicine-hackathon-l5ne.vercel.app"><img src="assets/aurelix.png" alt="The Aurelix AI screen where a doctor reviews retina photos" width="100%"></a>
+<h3><a href="https://mit-medicine-hackathon-l5ne.vercel.app">Aurelix AI</a></h3>
 Finding eye damage from diabetes earlier. My team took <b>3rd place at MIT Hacking Medicine Malaysia 2026</b>, where I led AI research and data science. The demo uses synthetic data.
+<br><br>
+<a href="https://mit-medicine-hackathon-l5ne.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/salmaputriinsani-alt/mit-medicine-hackathon">Code</a>
 <br><br>
 <code>React</code> <code>TypeScript</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/glucopass.png" alt="A plate of nasi lemak, one of the meals GlucoPass can analyse" width="100%">
+<img src="assets/glucopass.png" alt="Two GlucoPass screens, the blood sugar forecast and the meal page, beside a photo of nasi lemak" width="100%">
 <h3>GlucoPass</h3>
 An Android prototype that estimates what is in a Malaysian meal and shows a simulated blood sugar forecast.
 <br><br>

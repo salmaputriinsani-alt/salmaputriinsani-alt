@@ -2,7 +2,7 @@
 
 I study Computer Science (Data Science) at Albukhary International University in Malaysia and graduate in 2028. I build end-to-end AI products and interactive 3D web experiences—focused on **Applied AI** and **Forward Deployed Engineering**.
 
-**[Portfolio 👩🏻‍💻⛄](https://salma-portofolio-online.vercel.app)**
+**[Portfolio 👩🏻‍💻⛄](https://www.slmaptrins.me)**
  · **[LinkedIn ❄️](https://www.linkedin.com/in/salmaputriinsani)** · **[Kaggle 📊](https://www.kaggle.com/slmaptrins)** · **[Instagram 🌷](https://www.instagram.com/slmaptrins)**
 
 <img src="https://raw.githubusercontent.com/salmaputriinsani-alt/salmaputriinsani-alt/output/contributions.svg" alt="My GitHub contributions in the last year as a 3D graph in maroon and ivory" width="100%">

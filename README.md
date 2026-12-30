@@ -58,6 +58,6 @@ A bin that recognises rubbish with a camera and sorts it by type. Still in progr
 | Area | Tools |
 | --- | --- |
 | **AI and data** | Python, SQL, pandas, scikit-learn, XGBoost |
-| **Neuroscience** | R, Keras |
+| **Neuroscience** | R, Rust |
 | **Finance** | OCaml (learning) |
-| **Web and mobile** | JavaScript, TypeScript, React, Three.js, Kotlin |
+| **Web and mobile** | JavaScript, TypeScript, React, Three.js, Kotlin, Swift|
